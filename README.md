@@ -4,7 +4,7 @@ Individual assignment for **Internet Programming I (INSY3061)**, Department of I
 
 - **Student:** Rediet Wale
 - **ID:** 0537/17
-- **GitHub repository:** https://github.com/your-username/portfolio  <!-- replace with your link -->
+- **GitHub repository:** https://redu1223.github.io/Portfolio/
 
 ## About the project
 
